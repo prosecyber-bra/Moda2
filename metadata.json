@@ -1,0 +1,6 @@
+{
+  "name": "Estúdio de Moda",
+  "description": "Desenvolvimento de moda técnica, modelagem e consultoria para marcas de luxo e empreendedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
