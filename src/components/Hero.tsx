@@ -11,10 +11,10 @@ export default function Hero() {
         <img
           src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&q=80&w=2000"
           alt="Atelier PRISMA"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover opacity-80"
         />
-        <div className="absolute inset-0 bg-studio-dark/80 mix-blend-multiply"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-studio-dark/90 via-studio-dark/50 to-transparent"></div>
+        <div className="absolute inset-0 bg-studio-dark/20 mix-blend-multiply"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-studio-dark/80 via-studio-dark/20 to-transparent"></div>
       </div>
 
       <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6">
