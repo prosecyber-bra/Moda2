@@ -1,14 +1,14 @@
 export const translations = {
   PT: {
     hero: {
-      title: 'Desenvolvimento de Moda com <span class="italic">Estratégia</span> e Precisão',
-      subtitle: 'Acompanhamos cada etapa do processo, da ideia à produção, oferecendo soluções técnicas para marcas, confecções, designers e empreendedores que buscam qualidade, organização e identidade.',
+      title: 'Do conceito ao produto final.',
+      subtitle: 'Estratégia, criatividade e técnica<br/>para coleções de sucesso.',
       btnQuote: 'Solicitar orçamento',
       btnServices: 'Ver Serviços'
     },
     about: {
       tag: 'Posicionamento',
-      text: '"Estúdio de Desenvolvimento de Moda: Modelagem, Desenvolvimento de Produto, Consultoria, Estamparia e Engenharia do Vestuário."'
+      text: '"PRISMA: Modelagem, Desenvolvimento de Produto, Consultoria, Estamparia e Engenharia do Vestuário."'
     },
     services: {
       title: 'Nossos Serviços',
@@ -95,14 +95,14 @@ export const translations = {
   },
   EN: {
     hero: {
-      title: 'Fashion Development with <span class="italic">Strategy</span> and Precision',
-      subtitle: 'We follow every step of the process, from idea to production, offering technical solutions for brands, manufacturers, designers and entrepreneurs seeking quality, organization and identity.',
+      title: 'From concept to final product.',
+      subtitle: 'Strategy, creativity and technique<br/>for successful collections.',
       btnQuote: 'Request quote',
       btnServices: 'View Services'
     },
     about: {
       tag: 'Positioning',
-      text: '"Fashion Development Studio: Pattern Making, Product Development, Consulting, Print Design and Apparel Engineering."'
+      text: '"PRISMA: Pattern Making, Product Development, Consulting, Print Design and Apparel Engineering."'
     },
     services: {
       title: 'Our Services',
@@ -189,14 +189,14 @@ export const translations = {
   },
   ES: {
     hero: {
-      title: 'Desarrollo de Moda con <span class="italic">Estrategia</span> y Precisión',
-      subtitle: 'Acompañamos cada etapa del proceso, desde la idea hasta la producción, ofreciendo soluciones técnicas para marcas, confecciones, diseñadores y emprendedores que buscan calidad, organización e identidad.',
+      title: 'Del concepto al producto final.',
+      subtitle: 'Estrategia, creatividad y técnica<br/>para colecciones de éxito.',
       btnQuote: 'Solicitar presupuesto',
       btnServices: 'Ver Servicios'
     },
     about: {
       tag: 'Posicionamiento',
-      text: '"Estudio de Desarrollo de Moda: Patronaje, Desarrollo de Producto, Consultoría, Estampado e Ingeniería de Vestuario."'
+      text: '"PRISMA: Patronaje, Desarrollo de Producto, Consultoría, Estampado e Ingeniería de Vestuario."'
     },
     services: {
       title: 'Nuestros Servicios',

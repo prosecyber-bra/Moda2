@@ -6,7 +6,7 @@ const testimonials = [
   {
     name: 'Maria Fernanda',
     role: 'Fundadora de Marca de Luxo',
-    text: 'A parceria com o Estúdio de Moda foi fundamental para o lançamento da nossa nova coleção. A precisão na modelagem e a ficha técnica impecável otimizaram nossa produção em 30%.',
+    text: 'A parceria com a PRISMA foi fundamental para o lançamento da nossa nova coleção. A precisão na modelagem e a ficha técnica impecável otimizaram nossa produção em 30%.',
   },
   {
     name: 'Carlos Eduardo',

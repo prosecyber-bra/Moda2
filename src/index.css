@@ -1,19 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --color-studio-offwhite: #F4EFEA;
-  --color-studio-dark: #121212;
-  --color-studio-gold: #B5956E;
+  --color-studio-offwhite: #F8F5F2;
+  --color-studio-dark: #0F1115;
+  --color-studio-navy: #1A212E;
+  --color-studio-gold: #BFA071;
   --color-studio-gray: #555555;
-  --color-studio-sand: #D5C2AA;
+  --color-studio-sand: #E3DACD;
   --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-serif: "Josefin Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer utilities {
   .glass-nav {
-    background: rgba(18, 18, 18, 0.95);
+    background: rgba(15, 17, 21, 0.95);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(255,255,255,0.05);
   }

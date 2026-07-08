@@ -6,49 +6,35 @@ export default function Hero() {
   const t = translations[lang].hero;
 
   return (
-    <header className="relative min-h-screen pt-20 flex flex-col md:flex-row bg-studio-offwhite">
-      <div className="w-full md:w-5/12 flex items-center justify-center p-8 md:p-16 lg:p-24 relative z-10">
-        <div className="max-w-lg">
-          <h1 
-            className="font-serif text-4xl md:text-5xl lg:text-6xl mb-6 leading-[1.1] animate-fade-in text-studio-dark"
-            dangerouslySetInnerHTML={{ __html: t.title }}
-          />
-          <h2 className="text-xs md:text-sm font-sans uppercase tracking-[0.2em] font-bold text-studio-gold mb-6">
-            Desenvolvimento de produto para moda<br/>
-            Com estratégia, precisão e identidade.
-          </h2>
-          <p className="text-base md:text-lg text-studio-gray mb-10 leading-relaxed max-w-md">
-            {t.subtitle}
-          </p>
-          <div className="flex flex-col sm:flex-row items-center gap-4">
-            <a
-              href="#servicos"
-              className="w-full sm:w-auto bg-studio-dark text-white px-8 py-4 text-xs md:text-sm uppercase tracking-[0.2em] font-bold hover:bg-studio-gold transition-soft text-center"
-            >
-              Conheça nossos serviços
-            </a>
-            <a
-              href="#contato"
-              className="w-full sm:w-auto border border-studio-dark text-studio-dark px-8 py-4 text-xs md:text-sm uppercase tracking-[0.2em] font-bold hover:bg-studio-dark hover:text-white transition-soft text-center"
-            >
-              Solicite um orçamento
-            </a>
-          </div>
-        </div>
-      </div>
-      
-      <div className="w-full md:w-7/12 relative min-h-[50vh] md:min-h-screen">
+    <header className="relative min-h-screen flex items-center pt-20">
+      <div className="absolute inset-0 z-0">
         <img
           src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&q=80&w=2000"
-          alt="Desenho técnico e tecidos"
-          className="absolute inset-0 w-full h-full object-cover"
+          alt="Atelier PRISMA"
+          className="w-full h-full object-cover"
         />
-        {/* Decorative dots */}
-        <div className="absolute right-6 top-1/2 transform -translate-y-1/2 flex flex-col space-y-4 hidden md:flex">
-          <div className="w-2 h-2 rounded-full bg-studio-gold"></div>
-          <div className="w-2 h-2 rounded-full bg-white"></div>
-          <div className="w-2 h-2 rounded-full bg-white"></div>
-          <div className="w-2 h-2 rounded-full bg-white"></div>
+        <div className="absolute inset-0 bg-studio-dark/80 mix-blend-multiply"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-studio-dark/90 via-studio-dark/50 to-transparent"></div>
+      </div>
+
+      <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6">
+        <div className="max-w-2xl">
+          <h1 
+            className="font-serif text-5xl md:text-6xl lg:text-7xl mb-6 leading-[1.1] animate-fade-in text-white tracking-wide uppercase"
+            dangerouslySetInnerHTML={{ __html: t.title }}
+          />
+          <p 
+            className="text-base md:text-lg text-white/80 mb-10 leading-relaxed max-w-md font-sans"
+            dangerouslySetInnerHTML={{ __html: t.subtitle }}
+          />
+          <div className="flex flex-col sm:flex-row items-center gap-4">
+            <a
+              href="#metodo"
+              className="w-full sm:w-auto border border-studio-gold text-studio-gold px-8 py-4 text-xs md:text-[11px] uppercase tracking-[0.2em] font-bold hover:bg-studio-gold hover:text-white transition-soft text-center"
+            >
+              Conheça nosso método
+            </a>
+          </div>
         </div>
       </div>
     </header>

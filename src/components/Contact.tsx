@@ -131,7 +131,7 @@ export default function Contact() {
                 Vamos desenvolver algo extraordinário juntos?
               </h3>
               <p className="text-studio-dark/80 text-base md:text-lg">
-                Fale com o Estúdio Moda e leve sua marca para o próximo nível.
+                Fale com a PRISMA e leve sua marca para o próximo nível.
               </p>
             </div>
           </div>
@@ -147,7 +147,7 @@ export default function Contact() {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4" />
-                <span>contato@estudiomoda.com.br</span>
+                <span>contato@prisma.com.br</span>
               </div>
             </div>
           </div>

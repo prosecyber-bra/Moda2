@@ -6,8 +6,7 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
-import Process from './components/Process';
-import Highlights from './components/Highlights';
+import Concept from './components/Concept';
 import Portfolio from './components/Portfolio';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -22,8 +21,7 @@ export default function App() {
         <Navbar />
         <Hero />
         <Services />
-        <Process />
-        <Highlights />
+        <Concept />
         <Portfolio />
         <Contact />
         <Footer />

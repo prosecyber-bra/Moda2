@@ -51,7 +51,7 @@ export default function Highlights() {
           {/* Column 3 */}
           <div className="flex flex-col h-full">
             <h3 className="font-serif text-2xl md:text-3xl mb-6 text-studio-dark uppercase">
-              Sobre o<br/>Estúdio Moda
+              Sobre a<br/>PRISMA
             </h3>
             <p className="text-sm md:text-base text-studio-gray mb-10 leading-relaxed">
               Mais de 20 anos de experiência no desenvolvimento de produtos para a indústria da moda.
@@ -62,7 +62,7 @@ export default function Highlights() {
             <div className="mt-auto relative h-64 overflow-hidden">
               <img 
                 src="https://images.unsplash.com/photo-1551368940-272e700a0b67?auto=format&fit=crop&q=80&w=800" 
-                alt="Sobre o Estúdio" 
+                alt="Sobre a PRISMA" 
                 className="absolute inset-0 w-full h-full object-cover"
               />
             </div>
