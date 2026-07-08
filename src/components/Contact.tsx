@@ -1,8 +1,6 @@
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../translations';
 import React, { useState } from 'react';
-import { collection, doc, setDoc, serverTimestamp } from 'firebase/firestore';
-import { db, handleFirestoreError, OperationType } from '../firebase';
 import { Mail, Phone } from 'lucide-react';
 
 export default function Contact() {
@@ -24,14 +22,9 @@ export default function Contact() {
     setIsSuccess(false);
 
     try {
-      const docRef = doc(collection(db, 'contactRequests'));
-      await setDoc(docRef, {
-        name: formData.name,
-        email: formData.email,
-        service: formData.service,
-        message: formData.message,
-        createdAt: serverTimestamp()
-      });
+      // Simulate network request since Firebase was removed
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      
       setIsSuccess(true);
       setFormData({
         name: '',
@@ -40,7 +33,7 @@ export default function Contact() {
         message: ''
       });
     } catch (error) {
-      handleFirestoreError(error, OperationType.CREATE, 'contactRequests');
+      console.error('Error submitting form:', error);
     } finally {
       setIsSubmitting(false);
     }
