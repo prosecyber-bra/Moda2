@@ -26,7 +26,7 @@ export default function Services() {
   ];
 
   return (
-    <section id="metodo" className="py-24 px-6 bg-studio-offwhite border-t border-gray-200">
+    <section id="servicos" className="py-24 px-6 bg-studio-offwhite border-t border-gray-200">
       <div className="max-w-[1400px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16">
           {services.map((service, index) => {

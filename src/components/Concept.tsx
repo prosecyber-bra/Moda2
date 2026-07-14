@@ -10,7 +10,7 @@ export default function Concept() {
   ];
 
   return (
-    <section id="processo" className="bg-studio-dark text-white py-24 px-6">
+    <section id="metodo" className="bg-studio-dark text-white py-24 px-6">
       <div className="max-w-[1000px] mx-auto flex flex-col gap-16 md:gap-24">
         
         {/* Top Section */}
