@@ -27,7 +27,6 @@ export default function Footer() {
         </div>
 
         <div className="max-w-2xl text-center space-y-4 mb-24">
-          <h3 className="text-lg md:text-xl font-bold font-sans">PRISMA – Desenvolvimento de Produto para Moda</h3>
           <p className="text-sm md:text-base text-white/70">Transformamos ideias em produtos prontos para produção.</p>
           <p className="text-xs text-white/50 pt-4">São Paulo, Brasil</p>
         </div>
